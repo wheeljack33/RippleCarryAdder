@@ -1,0 +1,1 @@
+create_clock -period 40 -name clk [get_ports clk]  # 25 MHz (f/4 if standard is 100 MHz)
